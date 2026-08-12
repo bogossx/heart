@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>Heart Particle Animation</title>
+    <style>
+        body { margin: 0; overflow: hidden; background-color: #050505; }
+        canvas { display: block; }
+        svg { display: none; } /* إخفاء مسار الـ SVG */
+    </style>
+</head>
+<body>
+
+    <!-- مسار القلب SVG -->
+    <svg viewBox="0 0 600 552">
+        <path id="heart-path" d="M300,150 C300,150 220,50 130,50 C60,50 10,105 10,180 C10,290 140,390 300,500 C460,390 590,290 590,180 C590,105 540,50 470,50 C380,50 300,150 300,150 Z" />
+    </svg>
+
+    <!-- المكتبات المطلوبة -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+
+    <!-- كود JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
